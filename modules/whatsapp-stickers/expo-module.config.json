@@ -1,0 +1,9 @@
+{
+  "platforms": ["ios", "android"],
+  "ios": {
+    "modules": ["WhatsAppStickersModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.whatsappstickers.WhatsAppStickersModule"]
+  }
+}
